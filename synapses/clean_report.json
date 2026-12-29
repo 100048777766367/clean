@@ -1,0 +1,23 @@
+{
+  "verdict": "🟡 WARN_HYGIENE",
+  "files_scanned": 13,
+  "secret_leaks_count": 0,
+  "pii_hits_count": 1,
+  "code_warnings_count": 0,
+  "junk_files_count": 0,
+  "secret_hits": [],
+  "pii_hits": [
+    {
+      "file": ".github/workflows/retina_lifecycle.yml",
+      "line": 50,
+      "rule": "PERSONAL_EMAIL"
+    }
+  ],
+  "code_warnings": [],
+  "junk_files": [],
+  "target_repo": "retina",
+  "commit_sha": "19c15ba",
+  "epoch": 1,
+  "updated_utc": "2026-12-29 00:52 UTC",
+  "quantum_cid": "e73264b48e4738ce2e40eea2ede2c836c378526c0bd60e7d9fae090526d4f0158b3d97d94c26033f8beba6e7476ddb3b7eba792399759fca26b9a8efff48ee35"
+}

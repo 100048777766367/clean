@@ -1,5 +1,12 @@
-# 📦 Bodhi Sovereign Node: `clean`
-> **Vai trò:** Trạm Tẩy Uế, Quét Rò Rỉ Secret, Khử Khuẩn Backdoor & Chuẩn Hóa Linter
+# 🧼 BODHI CLEAN v2.0 — TRẠM QUÉT BẢO MẬT, ZERO-PII & KHỬ KHUẨN MÃ NGUỒN
 
-- Python 3.14 & Setup v7.
-- python:3.14-slim container.
+> **Hợp đồng:** `bodhi.clean.v2` | **Kỷ nguyên:** `#1` | **Cập nhật:** `2026-12-29 00:52 UTC` | **Phán quyết:** **🟡 WARN_HYGIENE**
+> **Repo kiểm định:** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@19c15ba`)
+
+| Hạng Mục Quét Thực Tế | Số Lượng | Đánh Giá |
+| :--- | :---: | :---: |
+| **Tệp văn bản đã quét** | `13` | Đã kiểm tra toàn bộ |
+| **Rò rỉ Secret / Token / Private Key** | **`0`** | 🟢 AN TOÀN |
+| **Rò rỉ PII (Email cá nhân)** | **`1`** | 🟡 CẦN XỬ LÝ |
+| **Cảnh báo lệnh nguy hiểm (`eval`/`exec`/`shell=True`)** | **`0`** | 🟢 SẠCH |
+| **Rác bytecode (`__pycache__`/`.pyc`)** | **`0`** | 🟢 SẠCH |

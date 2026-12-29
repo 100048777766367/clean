@@ -1,0 +1,10 @@
+{
+    "contract": "bodhi.clean.v2",
+    "identity": "100048777766367/clean",
+    "epoch": 1,
+    "timestamp": 1798505530,
+    "target_repo": "retina",
+    "verdict": "🟡 WARN_HYGIENE",
+    "secret_leaks": 0,
+    "cid": "e73264b48e4738ce2e40eea2ede2c836c378526c0bd60e7d9fae090526d4f0158b3d97d94c26033f8beba6e7476ddb3b7eba792399759fca26b9a8efff48ee35"
+}
