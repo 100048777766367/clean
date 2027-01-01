@@ -1,7 +1,7 @@
 # 🧼 BODHI CLEAN v2.0 — TRẠM QUÉT BẢO MẬT, ZERO-PII & KHỬ KHUẨN MÃ NGUỒN
 
-> **Hợp đồng:** `bodhi.clean.v2` | **Kỷ nguyên:** `#8` | **Cập nhật:** `2026-12-31 16:21 UTC` | **Phán quyết:** **🟡 WARN_HYGIENE**
-> **Repo kiểm định:** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@bc69cc8`)
+> **Hợp đồng:** `bodhi.clean.v2` | **Kỷ nguyên:** `#9` | **Cập nhật:** `2027-01-01 01:22 UTC` | **Phán quyết:** **🟡 WARN_HYGIENE**
+> **Repo kiểm định:** [`100048777766367/retina`](https://github.com/100048777766367/retina) (`@37cff3b`)
 
 | Hạng Mục Quét Thực Tế | Số Lượng | Đánh Giá |
 | :--- | :---: | :---: |
